@@ -1,0 +1,5 @@
+C:/Users/phumu/OneDrive/Documents/Assingment 1/Q3/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/Q3.dir
+C:/Users/phumu/OneDrive/Documents/Assingment 1/Q3/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/Users/phumu/OneDrive/Documents/Assingment 1/Q3/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/phumu/OneDrive/Documents/Assingment 1/Q3/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/Q3_autogen_timestamp_deps.dir
+C:/Users/phumu/OneDrive/Documents/Assingment 1/Q3/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/Q3_autogen.dir

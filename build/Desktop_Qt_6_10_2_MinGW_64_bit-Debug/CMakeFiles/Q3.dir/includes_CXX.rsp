@@ -1,0 +1,1 @@
+-IC:/Users/phumu/OneDrive/DOCUME~1/ASSING~1/Q3/build/DESKTO~1/Q3_AUT~1/include -isystem C:/Qt/6.10.2/mingw_64/include/QtCore -isystem C:/Qt/6.10.2/mingw_64/include -isystem "C:/Qt/6.10.2/mingw_64/mkspecs/win32-g++" -isystem C:/Qt/6.10.2/mingw_64/include/QtGui -isystem C:/Qt/6.10.2/mingw_64/include/QtWidgets
